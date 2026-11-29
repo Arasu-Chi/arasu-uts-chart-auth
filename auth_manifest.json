@@ -1,1 +1,7 @@
-{}
+{
+  "AC-6QAZ-F5NZ": {
+    "hash": "a8dca3ade4e40935133adf3c8a486bb1cb543da540b58bc0ef333f30ff13876d",
+    "salt": "420ff30d9d46eb36f99cc4778f9cf5e7",
+    "status": "active"
+  }
+}
