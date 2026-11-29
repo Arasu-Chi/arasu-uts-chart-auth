@@ -1,8 +1,10 @@
 # UTS Chart — auth manifest (public, intentionally)
 
-This repo holds ONLY `auth_manifest.json`: for each UTS Chart app user,
-their user ID, a random salt, and a PBKDF2-SHA256 password hash. Nothing
-here is reversible to a real password, and nothing here relates to any
+This repo holds ONLY `auth_manifest.json`: for each UTS Chart app user, a
+record keyed by **sha256(user_id)** — never the raw user ID, since user IDs
+are real emails/mobile numbers and this repo is public — containing a
+random salt and a PBKDF2-SHA256 password hash. Nothing here is reversible
+to a real password or a real user ID, and nothing here relates to any
 trading strategy or account. It is public only so the app can fetch it
 over plain HTTPS with no embedded access token (a private repo would need
 one baked into every install, which is worse: anyone could extract it and
