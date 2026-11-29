@@ -1,1 +1,7 @@
-{}
+{
+  "ebc9023edc739e2829f8bc5887e60f1ead6d9d09e01ccdebbccce4e04fa9c2e8": {
+    "hash": "cbf582beba68fc2f0affdaca45506b91f50a90e274c081c9b82838a316cdcbc9",
+    "salt": "b9c6360624d1ff5a8c5be443fc4a2c59",
+    "status": "active"
+  }
+}
