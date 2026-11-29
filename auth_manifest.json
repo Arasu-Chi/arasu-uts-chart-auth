@@ -1,7 +1,17 @@
 {
+  "AC-HMBW-RT2M": {
+    "hash": "335c8d59b7c7eec3b56571cbecf7f0d50fbcf1c0516b04ad62fa1978bdf73645",
+    "salt": "8eb0e78ea7864040d4cefb14e32a4aab",
+    "status": "active"
+  },
   "AC-TY3R-SAJD": {
     "hash": "7188ffd7439631f113768c6239c743800a223ed189b5905ac322c27e265ab766",
     "salt": "45c25ebbf7557549b558baacf86df946",
+    "status": "active"
+  },
+  "AC-V3KT-BZGB": {
+    "hash": "eea6dfee7a2c1f1d23b29f75e25e27d383511691eaf3e3a40bbc78ce23d124f1",
+    "salt": "c51f2c2c8e4210f9b942b613aba67724",
     "status": "active"
   }
 }
