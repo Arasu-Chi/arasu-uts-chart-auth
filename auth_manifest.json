@@ -1,1 +1,7 @@
-{}
+{
+  "test_user_delete_me": {
+    "hash": "da6fa308b65f21810370f81e2eebeec4152ffa5e59fc3d60f2cfdd48eae9b378",
+    "salt": "73073ce16698adb51d1dc3ea185e46e6",
+    "status": "active"
+  }
+}
