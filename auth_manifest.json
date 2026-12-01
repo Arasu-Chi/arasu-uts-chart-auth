@@ -1,4 +1,10 @@
 {
+  "AC-24B4-VWUB": {
+    "hash": "620bc4207ce7dbf43a92d9324d45860f8a2d428b55982d3ccb381e1b09292012",
+    "salt": "af8e726e22fc3656d65059edb5f0485d",
+    "status": "active",
+    "tier": "basic"
+  },
   "AC-HMBW-RT2M": {
     "hash": "9757cbf1efcb437b9fa495d3eee33712bccd0f7ab32429f56b4d2963f8802e05",
     "salt": "4e7c254297680e311587a4c0e3b43d01",
