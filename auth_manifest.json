@@ -6,8 +6,8 @@
     "tier": "basic"
   },
   "AC-HMBW-RT2M": {
-    "hash": "9757cbf1efcb437b9fa495d3eee33712bccd0f7ab32429f56b4d2963f8802e05",
-    "salt": "4e7c254297680e311587a4c0e3b43d01",
+    "hash": "60f229d65561645814f5015b7452a05cd622ef2dfae22c0fd816bf177c1166e4",
+    "salt": "be531162b80fef6dfbdabd124a50e3cc",
     "status": "active",
     "tier": "basic"
   },
