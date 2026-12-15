@@ -22,5 +22,11 @@
     "salt": "c51f2c2c8e4210f9b942b613aba67724",
     "status": "active",
     "tier": "basic"
+  },
+  "AC-WC9E-N8NZ": {
+    "hash": "41cbddc565f2f3708b1992dfab483d4efa10707e7264263381d071acf71c0619",
+    "salt": "7a4e020d8e91c264f6866badbdf0707f",
+    "status": "active",
+    "tier": "premium"
   }
 }
